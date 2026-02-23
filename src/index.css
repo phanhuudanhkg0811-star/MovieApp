@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Netflix Sans";
+  src:
+    local("NetflixSans-Regular"),
+    /* Thêm dấu / để luôn tìm từ thư mục gốc public */
+    url("/fonts/NetflixSans-Regular.woff2") format("woff2");
+  font-weight: 400; /* Dùng số để trình duyệt hiểu tốt nhất */
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Netflix Sans";
+  src:
+    local("NetflixSans-Bold"),
+    url("/fonts/NetflixSans-Bold.woff2") format("woff2");
+  font-weight: 700; /* bold tương đương 700 */
+}
+
+@font-face {
+  font-family: "Netflix Sans";
+  src:
+    local("NetflixSans-Medium"),
+    url("/fonts/NetflixSans-Medium.woff2") format("woff2");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Netflix Sans";
+  src:
+    local("NetflixSans-Light"),
+    url("/fonts/NetflixSans-Light.woff2") format("woff2");
+  font-weight: 300; /* Thay 'light' bằng 300 vì CSS không nhận chữ 'light' ở đây */
+}
+
+#root{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+  text-align: start;
+}
+
+body {
+  font-family: 'Netflix Sans', sans-serif; /* Thêm sans-serif làm dự phòng */
+}
